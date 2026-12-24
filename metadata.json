@@ -1,0 +1,6 @@
+{
+  "name": "UdayaVisuals — Studio Web & Desain",
+  "description": "Studio pembuatan aplikasi web dan desain untuk perusahaan, hospitality, dan UMKM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

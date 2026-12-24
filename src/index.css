@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-udaya: #BC1823;
+  --color-udaya-dark: #6E0C13;
+  --color-ink: #1A1012;
+  --color-surface: #F3F1F1;
+
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: #FFFFFF;
+    scroll-behavior: auto;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  :focus-visible {
+    outline: 2px solid #BC1823;
+    outline-offset: 3px;
+  }
+
+  .on-red :focus-visible {
+    outline-color: #FFFFFF;
+  }
+}
+
+/* Smooth Lenis baseline */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: clip;
+}
